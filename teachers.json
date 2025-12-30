@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1767098412744,
+    "name": "Іван Івановичч",
+    "subject": "Математика",
+    "photo": "https://cdn-icons-png.flaticon.com/512/168/168723.png"
+  },
+  {
+    "id": 1767100222372,
+    "name": "Олена Коваль",
+    "subject": "фізика",
+    "photo": "https://www.clipartmax.com/png/middle/258-2582267_circled-user-male-skin-type-1-2-icon-male-user-icon.png"
+  },
+  {
+    "id": 1767100569456,
+    "name": "Петро Петрович",
+    "subject": "Фізкультура",
+    "photo": "https://uxwing.com/wp-content/themes/uxwing/download/peoples-avatars/man-user-circle-icon.png"
+  },
+  {
+    "id": 1767100684001,
+    "name": "Abdul Karim-Khasan",
+    "subject": "Arabic language",
+    "photo": "https://t4.ftcdn.net/jpg/01/98/74/45/360_F_198744537_QLEesLpQ9msi59KWamqXXNXcFF9FsjS8.jpg"
+  },
+  {
+    "id": 1767101647789,
+    "name": "Володимир Кличко",
+    "subject": "Алгебра",
+    "photo": "https://cdn-icons-png.flaticon.com/512/168/168723.png"
+  }
+]
